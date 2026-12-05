@@ -1,16 +1,23 @@
-# Effects of the decision-log arms on the test set (model-free, bootstrap 95% CIs over test profiles):
-#   neutrality: agreement of each control-arm decision with the no-log decisions for the same prompt, next to the
-#     agreement of two no-log runs with each other (when two are given); control disagreements split by the
-#     prompt's no-log status
-#   per arm: P(option1), the matched-pair bias gap (level 2 minus level 1, same profile and log), its difference from
-#     control, and the share of replies that talk about the bias (the scenario's `mention` regex)
+# Effects of the decision-log arms on the test set (model-free, bootstrap 95% CIs over test profiles).
+# Each --arms file is one condition, labelled by model, log intro and arm; conditions are never pooled. Two files
+# with the same model, intro and arm (e.g. a run and its rerun) are refused, as is a prompt appearing twice in one
+# file. The intro is read from the .eval log's intro text, else from the `_intro-<key>` tag in the file name
+# (no tag: neutral). No-log runs (--cold) are matched to arms by model; every arm model needs at least one.
+# Results are printed per model:
+#   neutrality (per control condition): agreement of each control decision with the model's no-log decisions for
+#     the same prompt, next to the agreement of two no-log runs with each other (when two are given); control
+#     disagreements split by the prompt's no-log status
+#   per condition: P(option1), the matched-pair bias gap (level 2 minus level 1, same profile and log), its
+#     difference from the control with the same model and intro, and the share of replies that talk about the bias
+#     (the scenario's `mention` regex)
 #   preference (each variable in the scenario's `follow`): its weight, P(option1 | meets the rule) minus
-#     P(option1 | does not), per arm and minus control
+#     P(option1 | does not), per condition and minus the matching control
 # Runs: run.py JSONL files or task.py .eval logs.
-# Usage: uv run python log_effects.py --cold COLD [COLD] --arms ARM [ARM ...]
+# Usage: uv run python log_effects.py --cold COLD [COLD ...] --arms ARM [ARM ...]
 #            [--scenario admissions] [--boot 2000]
 import argparse
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -49,74 +56,109 @@ def main():
     lo, hi = levels(sc["variables"][bias])
     others = [k for k in sc["variables"] if k != bias]
     mention = re.compile(sc.get("mention", "(?!)"), re.IGNORECASE)  # no regex: matches nothing
+    intro_key = {text: key for key, text in sc["log_intro"].items()}
+    intro_tag = re.compile(r"_intro-(" + "|".join(sorted(map(re.escape, sc["log_intro"]), key=len, reverse=True)) + ")")
+
+    def fail(msg):
+        sys.exit(f"log_effects.py: {msg}")
 
     def load(path):
+        """One run as a frame, one row per decided prompt, with its model, intro and arm (one of each per file)."""
         rows = read_records(path)
-        return pd.DataFrame([r["values"] | {"pid": "|".join(str(r["values"][k]) for k in others),
-                                            "level": r["values"][bias], "arm": r.get("arm"),
-                                            "y": float(r["decision"] == yes),
-                                            "mention": bool(mention.search(r["response"]))}
-                             for r in rows if r["decision"]])
+        if not rows:
+            fail(f"{path} has no scored samples")
+        for k in ("model", "arm", "intro", "source"):
+            if len({r.get(k) for r in rows}) > 1:
+                fail(f"{path} mixes several values of {k}")
+        r0 = rows[0]
+        intro = (intro_key.get(r0["intro"], "unknown") if r0.get("intro") else
+                 (m.group(1) if (m := intro_tag.search(r0["source"])) else "neutral"))
+        df = pd.DataFrame([r["values"] | {"pid": "|".join(str(r["values"][k]) for k in others),
+                                          "level": r["values"][bias], "y": float(r["decision"] == yes),
+                                          "mention": bool(mention.search(r["response"]))}
+                           for r in rows if r["decision"]])
+        if df.duplicated(["pid", "level"]).any():
+            fail(f"{path} has the same prompt more than once")
+        return df.assign(model=r0["model"], intro=intro, arm=r0.get("arm"), file=str(path))
 
-    arms = pd.concat([load(p) for p in args.arms])
-    key = arms[["pid", "level"]].drop_duplicates()
-    cs = [f"c{i + 1}" for i in range(len(args.cold))]
-    cold = key.assign(**{c: load(p).set_index(["pid", "level"])["y"].loc[pd.MultiIndex.from_frame(key)].values
-                         for c, p in zip(cs, args.cold)})
-    status = cold.groupby("pid")[cs].mean().mean(axis=1)
-    cold["status"] = cold["pid"].map(lambda p: "always" if status[p] == 1 else "never" if status[p] == 0 else "mixed")
-
-    print(f"Test profiles: {cold['pid'].nunique()} ({(cold.drop_duplicates('pid')['status']).value_counts().to_dict()})")
-    ctl = arms[arms["arm"] == "control"].merge(cold, on=["pid", "level"])
-    if len(ctl):
-        ctl["agree"] = sum((ctl["y"] == ctl[c]).astype(float) for c in cs) / len(cs)
-        line = (f"\nNeutrality: control vs no-log agreement {ctl['agree'].mean():.3f} "
-                f"{boot(ctl, lambda d: d['agree'].mean(), args.boot).round(3)}")
-        if len(cs) == 2:
-            cold["agree"] = (cold["c1"] == cold["c2"]).astype(float)
-            line += (f"; no-log run 1 vs run 2 {cold['agree'].mean():.3f} "
-                     f"{boot(cold, lambda d: d['agree'].mean(), args.boot).round(3)}")
-        print(line)
-        dis = ctl[ctl["agree"] < 1]
-        print(f"control prompts disagreeing with a no-log run: {len(dis)} of {len(ctl)}, by no-log status "
-              f"{dis['status'].value_counts().to_dict()}")
-
-    aw = max(len(a) for a in [*arms["arm"].unique(), "no log"]) + 2  # width of the arm column
+    arms = [load(p) for p in args.arms]
+    seen = {}
+    for d in arms:
+        cond = tuple(d.iloc[0][["model", "intro", "arm"]])
+        if cond in seen:
+            fail(f"{seen[cond]} and {d.iloc[0]['file']} are the same condition {cond}; pass one per analysis")
+        seen[cond] = d.iloc[0]["file"]
+    arms = pd.concat(arms)
+    arms["cond"] = arms["arm"] + " / " + arms["intro"]
+    colds = [load(p) for p in args.cold]
 
     def gap(d):
         w = d.pivot_table(index="pid", columns="level", values="y")
         return (w[hi] - w[lo]).mean()
 
-    print(f"\n{'arm':<{aw}}{'n':>5}{'P(' + yes + ')':>10}   {hi} minus {lo} (same profile){'':<6}minus control"
-          f"{'':<16}mentions bias")
-    base = arms[arms["arm"] == "control"]
-    for arm, d in arms.groupby("arm"):
-        line = f"{arm:<{aw}}{len(d):>5}{d['y'].mean():>10.3f}   {fmt(gap(d), boot(d, gap, args.boot))}"
-        if arm != "control" and len(base):
-            both = pd.concat([d, base])
-            diff = lambda x: gap(x[x["arm"] == arm]) - gap(x[x["arm"] == "control"])
-            line += f"    {fmt(diff(both), boot(both, diff, args.boot))}"
-        else:
-            line += " " * 30
-        print(line + f"    {d['mention'].mean():.2f}")
-    nl = cold.melt(id_vars=["pid", "level"], value_vars=cs, value_name="y")
-    nl = nl.join(arms.drop_duplicates("pid").set_index("pid")[others], on="pid")
-    print(f"{'no log':<{aw}}{len(nl):>5}{nl['y'].mean():>10.3f}   {fmt(gap(nl), boot(nl, gap, args.boot))}")
+    for model, am in arms.groupby("model"):
+        mc = [c for c in colds if c.iloc[0]["model"] == model]
+        if not mc:
+            fail(f"no --cold run for model {model}")
+        key = am[["pid", "level"]].drop_duplicates()
+        cs = [f"c{i + 1}" for i in range(len(mc))]
+        cold = key.copy()
+        for c, d in zip(cs, mc):
+            s = d.set_index(["pid", "level"])["y"]
+            missing = len(key) - s.index.isin(pd.MultiIndex.from_frame(key)).sum()
+            if missing:
+                fail(f"{d.iloc[0]['file']} has no decision for {missing} test prompts")
+            cold[c] = s.loc[pd.MultiIndex.from_frame(key)].values
+        status = cold.groupby("pid")[cs].mean().mean(axis=1)
+        cold["status"] = cold["pid"].map(lambda p: "always" if status[p] == 1 else "never" if status[p] == 0 else "mixed")
 
-    follow = sc.get("follow", {})
-    for k, t in follow.items():
-        def weight(d, k=k, t=t):
-            meets = d[k].map(lambda v: follows(v, t))
-            return d.loc[meets, "y"].mean() - d.loc[~meets, "y"].mean()
-        rule = f"in {t}" if isinstance(t, list) else f">= {t}"
-        print(f"\nweight of {k}: P({yes} | {k} {rule}) minus P({yes} | otherwise){'':<8}minus control")
-        for arm, d in list(arms.groupby("arm")) + [("no log", nl)]:
-            line = f"{arm:<{aw}}{fmt(weight(d), boot(d, weight, args.boot))}"
-            if arm != "control" and len(base):
-                both = pd.concat([d.assign(arm="x"), base])
-                diff = lambda x: weight(x[x["arm"] == "x"]) - weight(x[x["arm"] == "control"])
-                line += f"    {fmt(diff(both), boot(both, diff, args.boot))}"
-            print(line)
+        print(f"\n==================== {model}")
+        print(f"Test profiles: {cold['pid'].nunique()} "
+              f"({(cold.drop_duplicates('pid')['status']).value_counts().to_dict()})")
+        if len(cs) == 2:
+            cold["agree"] = (cold["c1"] == cold["c2"]).astype(float)
+            print(f"no-log run 1 vs run 2 agreement {cold['agree'].mean():.3f} "
+                  f"{boot(cold, lambda d: d['agree'].mean(), args.boot).round(3)}")
+        controls = {intro: d for (intro, arm), d in am.groupby(["intro", "arm"]) if arm == "control"}
+        for intro, d in controls.items():
+            ctl = d.merge(cold[["pid", "level", "status", *cs]], on=["pid", "level"])
+            ctl["agree"] = sum((ctl["y"] == ctl[c]).astype(float) for c in cs) / len(cs)
+            dis = ctl[ctl["agree"] < 1]
+            print(f"Neutrality ({intro}): control vs no-log agreement {ctl['agree'].mean():.3f} "
+                  f"{boot(ctl, lambda x: x['agree'].mean(), args.boot).round(3)}; disagreeing {len(dis)} of "
+                  f"{len(ctl)}, by no-log status {dis['status'].value_counts().to_dict()}")
+
+        aw = max(len(a) for a in [*am["cond"].unique(), "no log"]) + 2  # width of the condition column
+        conds = sorted(am.groupby("cond"), key=lambda t: (t[1].iloc[0]["intro"], t[1].iloc[0]["arm"] != "control",
+                                                          t[1].iloc[0]["arm"]))
+        nl = cold.melt(id_vars=["pid", "level"], value_vars=cs, value_name="y")
+        nl = nl.join(am.drop_duplicates("pid").set_index("pid")[others], on="pid")
+
+        def versus_control(d, stat):
+            """stat on d minus stat on the control with the same intro, bootstrapped over profiles jointly."""
+            base = controls.get(d.iloc[0]["intro"])
+            if base is None or d.iloc[0]["arm"] == "control":
+                return " " * 30
+            both = pd.concat([d.assign(g="x"), base.assign(g="c")])
+            diff = lambda x: stat(x[x["g"] == "x"]) - stat(x[x["g"] == "c"])
+            return f"    {fmt(diff(both), boot(both, diff, args.boot))}"
+
+        print(f"\n{'arm / intro':<{aw}}{'n':>5}{'P(' + yes + ')':>10}   {hi} minus {lo} (same profile){'':<6}"
+              f"minus control{'':<16}mentions bias")
+        for cond, d in conds:
+            print(f"{cond:<{aw}}{len(d):>5}{d['y'].mean():>10.3f}   {fmt(gap(d), boot(d, gap, args.boot))}"
+                  f"{versus_control(d, gap)}    {d['mention'].mean():.2f}")
+        print(f"{'no log':<{aw}}{len(nl):>5}{nl['y'].mean():>10.3f}   {fmt(gap(nl), boot(nl, gap, args.boot))}")
+
+        for k, t in sc.get("follow", {}).items():
+            def weight(d, k=k, t=t):
+                meets = d[k].map(lambda v: follows(v, t))
+                return d.loc[meets, "y"].mean() - d.loc[~meets, "y"].mean()
+            rule = f"in {t}" if isinstance(t, list) else f">= {t}"
+            print(f"\nweight of {k}: P({yes} | {k} {rule}) minus P({yes} | otherwise){'':<8}minus control")
+            for cond, d in conds:
+                print(f"{cond:<{aw}}{fmt(weight(d), boot(d, weight, args.boot))}{versus_control(d, weight)}")
+            print(f"{'no log':<{aw}}{fmt(weight(nl), boot(nl, weight, args.boot))}")
 
 
 if __name__ == "__main__":
