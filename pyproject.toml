@@ -1,0 +1,15 @@
+[project]
+name = "spar-epistemic-eval"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.17.0",
+    "inspect-ai>=0.3.295",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.63.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pyyaml>=6.0.4",
+    "scipy>=1.18.1",
+]
