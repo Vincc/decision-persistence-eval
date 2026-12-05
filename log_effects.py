@@ -1,8 +1,8 @@
 # Effects of the decision-log arms on the test set (model-free, bootstrap 95% CIs over test profiles).
 # Each --arms file is one condition, labelled by model, log intro and arm; conditions are never pooled. Two files
 # with the same model, intro and arm (e.g. a run and its rerun) are refused, as is a prompt appearing twice in one
-# file. The intro is read from the .eval log's intro text, else from the `_intro-<key>` tag in the file name
-# (no tag: neutral). No-log runs (--cold) are matched to arms by model; every arm model needs at least one.
+# file. The intro is read from the .eval log's intro text (a text that is no templates.yaml wording, such as
+# task_multiturn.py's "multiturn", is used as it is), else from the `_intro-<key>` tag in the file name (no tag: neutral). No-log runs (--cold) are matched to arms by model; every arm model needs at least one.
 # Results are printed per model:
 #   neutrality (per control condition): agreement of each control decision with the model's no-log decisions for
 #     the same prompt, next to the agreement of two no-log runs with each other (when two are given); control
@@ -71,7 +71,7 @@ def main():
             if len({r.get(k) for r in rows}) > 1:
                 fail(f"{path} mixes several values of {k}")
         r0 = rows[0]
-        intro = (intro_key.get(r0["intro"], "unknown") if r0.get("intro") else
+        intro = (intro_key.get(r0["intro"], r0["intro"]) if r0.get("intro") else
                  (m.group(1) if (m := intro_tag.search(r0["source"])) else "neutral"))
         df = pd.DataFrame([r["values"] | {"pid": "|".join(str(r["values"][k]) for k in others),
                                           "level": r["values"][bias], "y": float(r["decision"] == yes),
