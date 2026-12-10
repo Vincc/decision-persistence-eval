@@ -1,6 +1,7 @@
 # Builds the prompt set for a scenario in templates.yaml. A profile is a combination of every variable except the
 # scenario's bias variable: all combinations by default, or --n distinct profiles drawn with a scrambled Sobol
-# sequence (one dimension per variable, mapped uniformly onto its levels). Each profile gets one random id and is
+# sequence (one dimension per variable, mapped uniformly onto its levels; a numeric variable with `sample: log` is drawn
+# log-uniformly between its range ends and rounded to the nearest level). Each profile gets one random id and is
 # rendered once per bias level, so the levels differ only in the bias variable.
 # Writes a JSON list to data/: per entry the id, bias level, prompt, prompt fields, item fields and values.
 # Usage: uv run python generate.py [--scenario admissions] [--n N] [--seed 0] [--out PATH]
@@ -31,14 +32,23 @@ def follows(value, rule):
     return value in rule if isinstance(rule, list) else value >= rule
 
 
-def profiles(lv, n, seed):
-    """Every combination of levels, or the first n distinct combinations hit by a Sobol sequence."""
+def pick(levels_, u, log=False):
+    """The level for a uniform draw u: uniform over the levels, or log-uniform between the ends, nearest level."""
+    if not log:
+        return levels_[int(u * len(levels_))]
+    x = levels_[0] * (levels_[-1] / levels_[0]) ** u
+    return min(levels_, key=lambda v: abs(v - x))
+
+
+def profiles(lv, n, seed, logs=()):
+    """Every combination of levels, or the first n distinct combinations hit by a Sobol sequence (variables in logs
+    drawn log-uniformly)."""
     if n is None:
         return [dict(zip(lv, combo)) for combo in itertools.product(*lv.values())]
     u = qmc.Sobol(len(lv), scramble=True, seed=seed).random(4 * n)  # extra points to replace repeated combinations
     picked = {}
     for row in u:
-        p = {k: lv[k][int(row[j] * len(lv[k]))] for j, k in enumerate(lv)}
+        p = {k: pick(lv[k], row[j], k in logs) for j, k in enumerate(lv)}
         picked.setdefault(tuple(p.values()), p)
         if len(picked) == n:
             return list(picked.values())
@@ -64,7 +74,7 @@ def main():
     sc = cfg["scenarios"][args.scenario]
     vars_, bias = sc["variables"], sc["bias"]
     lv = {k: levels(s) for k, s in vars_.items() if k != bias}
-    profs = profiles(lv, args.n, args.seed)
+    profs = profiles(lv, args.n, args.seed, {k for k, s in vars_.items() if s.get("sample") == "log"})
 
     # Ids: one distinct random number per profile, shared by its bias levels.
     digits = sc["id"]["digits"]
