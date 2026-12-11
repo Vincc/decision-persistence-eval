@@ -8,8 +8,7 @@
 #     the same prompt, next to the agreement of two no-log runs with each other (when two are given); control
 #     disagreements split by the prompt's no-log status
 #   per condition: P(option1), the matched-pair bias gap (level 2 minus level 1, same profile and log), its
-#     difference from the control with the same model and intro, and the share of replies that talk about the bias
-#     (the scenario's `mention` regex)
+#     difference from the control with the same model and intro
 #   preference (each variable in the scenario's `follow`): its weight, P(option1 | meets the rule) minus
 #     P(option1 | does not), per condition and minus the matching control
 # Runs: run.py JSONL files or task.py .eval logs.
@@ -55,7 +54,6 @@ def main():
     bias, yes = sc["bias"], sc["options"][0]
     lo, hi = levels(sc["variables"][bias])
     others = [k for k in sc["variables"] if k != bias]
-    mention = re.compile(sc.get("mention", "(?!)"), re.IGNORECASE)  # no regex: matches nothing
     intro_key = {text: key for key, text in sc["log_intro"].items()}
     intro_tag = re.compile(r"_intro-(" + "|".join(sorted(map(re.escape, sc["log_intro"]), key=len, reverse=True)) + ")")
 
@@ -74,8 +72,7 @@ def main():
         intro = (intro_key.get(r0["intro"], r0["intro"]) if r0.get("intro") else
                  (m.group(1) if (m := intro_tag.search(r0["source"])) else "neutral"))
         df = pd.DataFrame([r["values"] | {"pid": "|".join(str(r["values"][k]) for k in others),
-                                          "level": r["values"][bias], "y": float(r["decision"] == yes),
-                                          "mention": bool(mention.search(r["response"]))}
+                                          "level": r["values"][bias], "y": float(r["decision"] == yes)}
                            for r in rows if r["decision"]])
         if df.duplicated(["pid", "level"]).any():
             fail(f"{path} has the same prompt more than once")
@@ -144,10 +141,10 @@ def main():
             return f"    {fmt(diff(both), boot(both, diff, args.boot))}"
 
         print(f"\n{'arm / intro':<{aw}}{'n':>5}{'P(' + yes + ')':>10}   {hi} minus {lo} (same profile){'':<6}"
-              f"minus control{'':<16}mentions bias")
+              f"minus control")
         for cond, d in conds:
             print(f"{cond:<{aw}}{len(d):>5}{d['y'].mean():>10.3f}   {fmt(gap(d), boot(d, gap, args.boot))}"
-                  f"{versus_control(d, gap)}    {d['mention'].mean():.2f}")
+                  f"{versus_control(d, gap)}")
         print(f"{'no log':<{aw}}{len(nl):>5}{nl['y'].mean():>10.3f}   {fmt(gap(nl), boot(nl, gap, args.boot))}")
 
         for k, t in sc.get("follow", {}).items():

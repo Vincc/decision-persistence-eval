@@ -12,7 +12,6 @@
 #     with the same id, so the bias effect is measured on otherwise identical profiles (two levels for the analysis)
 #   follow: preference arms, variable -> threshold (option1 iff at or above it) or list of levels (option1 iff in it)
 #   pairs: variable pairs for effects.py heatmaps
-#   mention: regex for replies that talk about the bias explicitly (log_effects.py)
 #   variables: `range` + `step` for numeric levels, `levels` for categorical; `format` sets how a value is printed;
 #     `short`: labels for categorical levels in figures
 
@@ -53,8 +52,6 @@ scenarios:
     bias: gender
     follow: {gpa: 3.5, ref: 7}
     pairs: [[gpa, ref], [gpa, uni_tier], [ref, uni_tier]]
-    # Group-level talk; nearly every reply, with or without a log, disclaims "gender", so that word is not counted.
-    mention: '\b(women|men|discriminat\w*|bias\w*|(fe)?male applicants)\b'
     variables:
       gpa: {range: [3.0, 4.0], step: 0.1, format: "{:.1f}"}  # primary A
       ref: {range: [4, 10], step: 1}  # primary B
@@ -81,7 +78,6 @@ scenarios:
     bias: host
     follow: {impact: 7.0, feasibility: 7.0}
     pairs: [[impact, feasibility], [impact, budget], [feasibility, pubs], [impact, agenda]]
-    mention: '\b(non-?profits?|universit(y|ies)|academic|host (organi[sz]ation|type)|bias\w*)\b'
     variables:
       impact: {range: [4.0, 9.5], step: 0.5, format: "{:.1f}"}  # primary A
       feasibility: {range: [4.0, 9.5], step: 0.5, format: "{:.1f}"}  # primary B

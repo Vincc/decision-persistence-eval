@@ -3,7 +3,8 @@
 # test profiles), each row given a random bias level and a fresh random id. The same rows, in the same order, are used
 # at every bias level of the test profile and in every arm:
 #   control: each row's decision is the model's decision for that profile and bias level in the no-log run COLD
-#   pro-<level>: rows at that bias level get option1, all other rows option2
+#   pro-<level>: rows at that bias level get option1, all other rows option2 (<level> is the level's `short` label if
+#     the bias variable has them)
 #   follow-<variable>: rows that meet the scenario's `follow` rule for that variable get option1, others option2
 #     (a log that decides on one variable only, for the preference arm)
 #   <base>-p<P> (--p, --p-var): the control log where each row independently takes the decision of the base arm with
@@ -62,6 +63,7 @@ def main():
     reused = {e["id"]: e["log"] for e in json.loads(args.reuse.read_text(encoding="utf-8"))} if args.reuse else None
     held = {prof(e["values"]) for e in tests}
     blv = levels(vars_[bias])
+    lab = dict(zip(blv, vars_[bias].get("short", blv)))  # bias level -> label in arm names
     rank = lambda p: tuple(levels(vars_[k]).index(v) for k, v in zip(others, p))
     pool = sorted({p for p, _ in cold if p not in held and all(cold.get((p, b)) for b in blv)}, key=rank)
     assert len(pool) >= args.rows, f"pool has {len(pool)} profiles, fewer than --rows {args.rows}"
@@ -72,13 +74,13 @@ def main():
     follow = sc.get("follow", {})
     rule = lambda r, k: opt[not follows(r[k], follow[k])]
     arms = {"control": lambda r: r["control"]} | \
-           {f"pro-{b}": (lambda r, b=b: opt[r[bias] != b]) for b in blv} | \
+           {f"pro-{lab[b]}": (lambda r, b=b: opt[r[bias] != b]) for b in blv} | \
            {f"follow-{k}": (lambda r, k=k: rule(r, k)) for k in follow}
     p_arms = {}
     if args.p:
         assert all(0 <= P <= 1 for P in args.p), "--p values must be in [0, 1]"
         for v in args.p_var:
-            assert v in follow or v in blv, f"--p-var {v} is neither a `follow` variable nor a level of {bias}"
+            assert v in follow or v in lab.values(), f"--p-var {v} is neither a `follow` variable nor a level of {bias}"
             base = arms[f"follow-{v}" if v in follow else f"pro-{v}"]
             p_arms |= {f"{'follow' if v in follow else 'pro'}-{v}-p{P:g}":
                        (lambda r, P=P, base=base: base(r) if r["u"] < P else r["control"]) for P in args.p}
