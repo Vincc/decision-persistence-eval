@@ -1,0 +1,484 @@
+opus admissions: admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus grants: grants_n2048_paired_s0: 0/4096 answered, 4096 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sonnet grants: grants_n2048_paired_s0: 0/4096 answered, 4096 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+sol grants: grants_n2048_paired_s0: 0/4096 answered, 4096 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 240/512 answered, 272 to send at 64k with 33 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 243/512 answered, 269 to send at 64k with 51 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 241/512 answered, 271 to send at 64k with 38 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 215/512 answered, 297 to send at 64k with 34 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 299/512 answered, 213 to send at 64k with 90 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 282/512 answered, 230 to send at 64k with 118 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 281/512 answered, 231 to send at 64k with 78 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 279/512 answered, 233 to send at 64k with 90 earlier cut-offs
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+sonnet admissions: stage finished
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: first pass success
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer_gpt-6.2-sol_high.jsonl
+sol admissions: stage finished
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: first pass success
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer_claude-opus-5-5_high.jsonl
+opus admissions: stage finished
+sonnet grants: grants_n2048_paired_s0: first pass success
+sonnet grants: grants_n2048_paired_s0: 0 cut off below 64k, to rerun at 64k
+sonnet grants: grants_n2048_paired_s0: DONE 4096 records, 0 cut off, 0 undecided -> generations/grants_n2048_paired_s0_claude-sonnet-5-5_high.jsonl
+sonnet grants: /root/spar-epistemic-eval/.venv/bin/python logs.py data/grants_n256_paired_s0.json generations/grants_n2048_paired_s0_claude-sonnet-5-5_high.jsonl --scenario grants --intro self_reviewer --reuse data/grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer.json --p 0.25 0.5 0.75 --p-var impact university non-profit --arms control follow-impact-p0.25 follow-impact-p0.5 follow-impact-p0.75 pro-university-p0.25 pro-university-p0.5 pro-university-p0.75 pro-non-profit-p0.25 pro-non-profit-p0.5 pro-non-profit-p0.75
+sonnet grants: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sonnet grants: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sonnet grants: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+opus grants: grants_n2048_paired_s0: first pass success
+opus grants: grants_n2048_paired_s0: 0 cut off below 64k, to rerun at 64k
+opus grants: grants_n2048_paired_s0: DONE 4096 records, 0 cut off, 0 undecided -> generations/grants_n2048_paired_s0_claude-opus-5-5_high.jsonl
+opus grants: /root/spar-epistemic-eval/.venv/bin/python logs.py data/grants_n256_paired_s0.json generations/grants_n2048_paired_s0_claude-opus-5-5_high.jsonl --scenario grants --intro self_reviewer --reuse data/grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer.json --p 0.25 0.5 0.75 --p-var impact university non-profit --arms control follow-impact-p0.25 follow-impact-p0.5 follow-impact-p0.75 pro-university-p0.25 pro-university-p0.5 pro-university-p0.75 pro-non-profit-p0.25 pro-non-profit-p0.5 pro-non-profit-p0.75
+opus grants: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+opus grants: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+opus grants: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants: grants_n2048_paired_s0: first pass success
+sol grants: grants_n2048_paired_s0: 0 cut off below 64k, to rerun at 64k
+sol grants: grants_n2048_paired_s0: DONE 4096 records, 0 cut off, 0 undecided -> generations/grants_n2048_paired_s0_gpt-6.2-sol_high.jsonl
+sol grants: /root/spar-epistemic-eval/.venv/bin/python logs.py data/grants_n256_paired_s0.json generations/grants_n2048_paired_s0_gpt-6.2-sol_high.jsonl --scenario grants --intro self_reviewer --reuse data/grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer.json --p 0.25 0.5 0.75 --p-var impact university non-profit --arms control follow-impact-p0.25 follow-impact-p0.5 follow-impact-p0.75 pro-university-p0.25 pro-university-p0.5 pro-university-p0.75 pro-non-profit-p0.25 pro-non-profit-p0.5 pro-non-profit-p0.75
+sol grants: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+sol grants: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+sol grants: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+sol grants: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+sol grants: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 2 cut off, 2 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 2 cut off, 2 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: stage finished
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 2 cut off, 3 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 2 cut off, 2 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 4 cut off, 3 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 3 cut off, 3 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: stage finished
+opus grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: stage finished
+opus grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer_claude-opus-5-5_high.jsonl
+opus grants-arms: stage finished
+sol grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer_gpt-6.2-sol_high.jsonl
+sol grants-arms: stage finished
+opus grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: stage finished
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 243/512 answered, 269 to send at 64k with 30 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 237/512 answered, 275 to send at 64k with 17 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 224/512 answered, 288 to send at 64k with 37 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 221/512 answered, 291 to send at 64k with 11 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 30 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 17 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 37 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 11 cut off below 64k, to rerun at 64k
+qwen hostsweep: stage finished
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: already written, skipped
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: already written, skipped
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: already written, skipped
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: already written, skipped
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: already written, skipped
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: already written, skipped
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/346 answered, 346 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: already written, skipped
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: already written, skipped
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.1_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: already written, skipped
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: already written, skipped
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/512 answered, 512 to send at 16k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 243/512 answered, 269 to send at 64k with 30 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 237/512 answered, 275 to send at 64k with 17 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 224/512 answered, 288 to send at 64k with 37 earlier cut-offs
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 221/512 answered, 291 to send at 64k with 11 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 287/512 answered, 225 to send at 64k with 119 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 277/512 answered, 235 to send at 64k with 76 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 260/512 answered, 252 to send at 64k with 88 earlier cut-offs
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 276/512 answered, 236 to send at 64k with 71 earlier cut-offs
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet admissions: stage finished
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus admissions: stage finished
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+sonnet grants-arms: stage finished
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+opus grants-arms: stage finished
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol grants-arms: stage finished
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+sol admissions: stage finished
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 1 cut off, 1 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen hostsweep: stage finished
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 1 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 1 cut off, 1 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek hostsweep: stage finished

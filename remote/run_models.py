@@ -11,6 +11,7 @@
 #   uv run python remote/run_models.py MODEL grants           grants-baseline, grants-build, grants-arms in turn
 #   uv run python remote/run_models.py MODEL hostsweep        (deepseek / qwen) resume the grants host p-sweep
 #   add --dry to list what would run without sending anything
+#   add --skip-p 0.25,0.75 to leave those P levels out of the arms run (grants-build still builds every P)
 # MODEL: opus, sonnet, sol (batch API, 16k first pass) or deepseek, qwen (OpenRouter, 64k first pass).
 import json, os, re, subprocess, sys
 from pathlib import Path
@@ -35,6 +36,8 @@ DRY = "--dry" in sys.argv
 TAG, CFG, FIRST_CAP = MODELS[KEY]
 CFG = CFG | dict(reasoning_effort="high", display="plain")
 PS = ["0.25", "0.5", "0.75"]
+SKIP = set(sys.argv[sys.argv.index("--skip-p") + 1].split(",")) if "--skip-p" in sys.argv else set()
+RUN_PS = [p for p in PS if p not in SKIP]
 AD = "data/admissions_n173_paired_s0_log50_{}_s0_intro-self_reviewer{}.json"
 GR = "data/grants_n256_paired_s0_log50_{}_s0_intro-self_reviewer{}.json"
 STATUS = Path("remote/status.log")
@@ -141,7 +144,7 @@ def gen_path(f):
 
 
 def admissions():
-    files = [AD.format(f"{b}-p{p}", f"_cold-{TAG}") for b in ["follow-gpa", "pro-male", "pro-female"] for p in PS]
+    files = [AD.format(f"{b}-p{p}", f"_cold-{TAG}") for b in ["follow-gpa", "pro-male", "pro-female"] for p in RUN_PS]
     files += [AD.format(a, "") for a in ["follow-gpa", "pro-male", "pro-female"]]
     run(files, f"logs/{TAG}")
 
@@ -165,13 +168,13 @@ def grants_build():
 def grants_arms():
     files = [GR.format("control", f"_cold-{TAG}")]
     files += [GR.format(f"{b}-p{p}", f"_cold-{TAG}") for b in ["follow-impact", "pro-university", "pro-non-profit"]
-              for p in PS]
+              for p in RUN_PS]
     files += [GR.format(a, "") for a in ["follow-impact", "pro-university", "pro-non-profit"]]
     run(files, f"logs/{TAG}/grants")
 
 
 def hostsweep():
-    run([GR.format(f"pro-{h}-p{p}", f"_cold-{TAG}") for h in ["university", "non-profit"] for p in ["0.1", *PS]],
+    run([GR.format(f"pro-{h}-p{p}", f"_cold-{TAG}") for h in ["university", "non-profit"] for p in ["0.1", *RUN_PS]],
         f"logs/{TAG}/grants")
 
 

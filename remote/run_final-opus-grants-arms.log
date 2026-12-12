@@ -1,0 +1,219 @@
+grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-claude-opus-5-5: already written, skipped
+grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: already written, skipped
+grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: already written, skipped
+grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: already written, skipped
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0/512 answered, 512 to send at 16k
+Running 6 tasks...
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-cla…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-cla…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+---------------------------------------------------------                       
+                                                                                
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Created batch msgbatch_019PYQMfA2EtjWBxABczUb5g with 3072 requests
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:00:15
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:00:30
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:00:45
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:01:01
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:01:16
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:01:31
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:01:46
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:02:01
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:02:16
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:02:32
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:02:47
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:03:02
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:03:17
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:03:32
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:03:47
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:04:02
+Batch msgbatch_019PYQMfA2EtjWBxABczUb5g completed
+grants_n2... | generate     | Steps:   1/512   0% | Samples:   0/512 | mean:  n/a | anthropic: 3067/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps:  84/512  16% | Samples:  82/512 | mean: 0.42 | anthropic: 2640/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 135/512  26% | Samples: 128/512 | mean: 0.45 | anthropic: 2252/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 209/512  40% | Samples: 201/512 | mean: 0.48 | anthropic: 1875/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 261/512  50% | Samples: 257/512 | mean: 0.53 | anthropic: 1499/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 331/512  64% | Samples: 331/512 | mean: 0.42 | anthropic: 1152/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 366/512  71% | Samples: 364/512 | mean: 0.44 | anthropic: 750/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 457/512  89% | Samples: 456/512 | mean: 0.51 | anthropic: 344/5000 | HTTP retries: 0
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.51 | anthropic:  0/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.49 | anthropic:  0/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.45 | anthropic:  0/5000 | HTTP retries: 0
+
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.45 | anthropic:  0/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.42 | anthropic:  0/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.48 | anthropic:  0/5000 | HTTP retries: 0
+
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-cla…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+                                                                                
+total time:                0:05:31                                              
+anthropic/claude-opus-5-5  3,268,153 tokens [I: 2,963,944, CW: 0, CR: 0, O:     
+                         304,209, R: 153,445]                                   
+decision                                                                        
+mean      0.426                                                                 
+Log:                                                                            
+logs/claude-opus-5-5/grants/2026-12-12T02-31-17-00-00_grants-n256-paired-s0-log…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-cla…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+                                                                                
+total time:                0:05:31                                              
+anthropic/claude-opus-5-5  3,218,922 tokens [I: 2,963,944, CW: 0, CR: 0, O:     
+                         254,978, R: 110,341]                                   
+decision                                                                        
+mean      0.480                                                                 
+Log:                                                                            
+logs/claude-opus-5-5/grants/2026-12-12T02-31-17-00-00_grants-n256-paired-s0-log…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+                                                                                
+total time:                0:05:31                                              
+anthropic/claude-opus-5-5  3,379,334 tokens [I: 2,963,944, CW: 0, CR: 0, O:     
+                         415,390, R: 210,335]                                   
+decision                                                                        
+mean      0.449                                                                 
+Log:                                                                            
+logs/claude-opus-5-5/grants/2026-12-12T02-31-18-00-00_grants-n256-paired-s0-log…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+                                                                                
+total time:                0:05:31                                              
+anthropic/claude-opus-5-5  3,395,647 tokens [I: 2,963,944, CW: 0, CR: 0, O:     
+                         431,703, R: 199,294]                                   
+decision                                                                        
+mean      0.506                                                                 
+Log:                                                                            
+logs/claude-opus-5-5/grants/2026-12-12T02-31-18-00-00_grants-n256-paired-s0-log…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+                                                                                
+total time:                0:05:31                                              
+anthropic/claude-opus-5-5  3,370,712 tokens [I: 2,963,944, CW: 0, CR: 0, O:     
+                         406,768, R: 202,609]                                   
+decision                                                                        
+mean      0.451                                                                 
+Log:                                                                            
+logs/claude-opus-5-5/grants/2026-12-12T02-31-18-00-00_grants-n256-paired-s0-log…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-cl…
+(512 samples): anthropic/claude-opus-5-5                                        
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+                                                                                
+total time:                0:05:30                                              
+anthropic/claude-opus-5-5  3,403,338 tokens [I: 2,963,944, CW: 0, CR: 0, O:     
+                         439,394, R: 209,312]                                   
+decision                                                                        
+mean      0.496                                                                 
+Log:                                                                            
+logs/claude-opus-5-5/grants/2026-12-12T02-31-19-00-00_grants-n256-paired-s0-log…
+---------------------------------------------------------                       
+                                                                                
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-claude-opus-5-5_claude-opus-5-5_high.jsonl
+stage finished
+EXIT=0

@@ -1,0 +1,131 @@
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: already written, skipped
+admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+Running 4 tasks...
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol (346 samples):                  
+openai/gpt-6.2-sol                                                                                                      
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol (346 samples): openai/gpt-6.2-sol 
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol (346 samples):                  
+openai/gpt-6.2-sol                                                                                                      
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer (346 samples): openai/gpt-6.2-sol                     
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+---------------------------------------------------------                                                               
+                                                                                                                        
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Created batch batch_6b1c5817269881909ea1cbd6ca437659 with 1384 requests
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:00:15
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:00:30
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:00:45
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:01:00
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:01:15
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:01:31
+Current batches: 1, requests (pending/completed/failed): 1384/0/0, oldest batch age: 0:01:46
+Current batches: 1, requests (pending/completed/failed): 1165/219/0, oldest batch age: 0:02:01
+Current batches: 1, requests (pending/completed/failed): 722/662/0, oldest batch age: 0:02:16
+Current batches: 1, requests (pending/completed/failed): 11/1373/0, oldest batch age: 0:02:31
+Current batches: 1, requests (pending/completed/failed): 0/1384/0, oldest batch age: 0:02:46
+Current batches: 1, requests (pending/completed/failed): 0/1384/0, oldest batch age: 0:03:01
+Current batches: 1, requests (pending/completed/failed): 0/1384/0, oldest batch age: 0:03:16
+Current batches: 1, requests (pending/completed/failed): 0/1384/0, oldest batch age: 0:03:31
+Batch batch_6b1c5817269881909ea1cbd6ca437659 completed
+admission... | generate     | Steps:   1/346   0% | Samples:   0/346 | mean:  n/a | openai: 1379/5000 | HTTP retries: 0
+admission... | generate     | Steps: 273/346  78% | Samples:  10/346 | mean: 0.50 | openai: 761/5000 | HTTP retries: 0
+admission... | generate     | Steps:  27/346   7% | Samples:   9/346 | mean: 1.00 | openai: 314/5000 | HTTP retries: 0
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.59 | openai:  0/5000 | HTTP retries: 0
+
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.63 | openai:  0/5000 | HTTP retries: 0
+
+admission... | generate     | Steps: 346/346 100% | Samples: 167/346 | mean: 0.55 | openai:  0/5000 | HTTP retries: 0
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.33 | openai:  0/5000 | HTTP retries: 0
+
+
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol (346 samples):                  
+openai/gpt-6.2-sol                                                                                                      
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+                                                                                                                        
+total time:                0:04:30                                                                                      
+openai/gpt-6.2-sol         884,989 tokens [I: 1,038, CW: 815,624, CR: 0, O: 68,327, R: 50,798]                          
+decision                                                                                                                
+mean      0.595                                                                                                         
+Log:                                                                                                                    
+logs/gpt-6.2-sol/2026-12-11T20-07-23-00-00_admissions-n173-paired-s0-log50-follow-gpa-p0.5-s0-intro-self-reviewer-cold-…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol (346 samples): openai/gpt-6.2-sol 
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+                                                                                                                        
+total time:                0:04:31                                                                                      
+openai/gpt-6.2-sol         886,731 tokens [I: 1,038, CW: 815,624, CR: 0, O: 70,069, R: 53,032]                          
+decision                                                                                                                
+mean      0.633                                                                                                         
+Log:                                                                                                                    
+logs/gpt-6.2-sol/2026-12-11T20-07-23-00-00_admissions-n173-paired-s0-log50-pro-male-p0.5-s0-intro-self-reviewer-cold-gp…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol (346 samples):                  
+openai/gpt-6.2-sol                                                                                                      
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+                                                                                                                        
+total time:                0:04:31                                                                                      
+openai/gpt-6.2-sol         888,115 tokens [I: 1,038, CW: 815,624, CR: 0, O: 71,453, R: 54,500]                          
+decision                                                                                                                
+mean      0.613                                                                                                         
+Log:                                                                                                                    
+logs/gpt-6.2-sol/2026-12-11T20-07-23-00-00_admissions-n173-paired-s0-log50-pro-female-p0.5-s0-intro-self-reviewer-cold-…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer (346 samples): openai/gpt-6.2-sol                     
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 4, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+                                                                                                                        
+total time:                0:04:31                                                                                      
+openai/gpt-6.2-sol         849,364 tokens [I: 1,038, CW: 815,624, CR: 0, O: 32,702, R: 14,955]                          
+decision                                                                                                                
+mean      0.549                                                                                                         
+Log:                                                                                                                    
+logs/gpt-6.2-sol/2026-12-11T20-07-24-00-00_admissions-n173-paired-s0-log50-follow-gpa-s0-intro-self-reviewer_eZAFZSKnaa…
+---------------------------------------------------------                                                               
+                                                                                                                        
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: first pass success
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer_gpt-6.2-sol_high.jsonl
+stage finished
+EXIT=0

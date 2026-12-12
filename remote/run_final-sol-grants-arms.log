@@ -1,0 +1,231 @@
+grants_n256_paired_s0_log50_control_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+grants_n256_paired_s0_log50_pro-university-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+grants_n256_paired_s0_log50_pro-non-profit-p0.5_s0_intro-self_reviewer_cold-gpt-6.2-sol: already written, skipped
+grants_n256_paired_s0_log50_follow-impact_s0_intro-self_reviewer: already written, skipped
+grants_n256_paired_s0_log50_pro-university_s0_intro-self_reviewer: already written, skipped
+grants_n256_paired_s0_log50_pro-non-profit_s0_intro-self_reviewer: already written, skipped
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0/512 answered, 512 to send at 16k
+Running 6 tasks...
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+---------------------------------------------------------                       
+                                                                                
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Created batch batch_6b1cb21c68908190ae190bd68ad7d2cc with 3072 requests
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:00:15
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:00:30
+Current batches: 1, requests (pending/completed/failed): 3072/0/0, oldest batch age: 0:00:45
+Current batches: 1, requests (pending/completed/failed): 2946/126/0, oldest batch age: 0:01:01
+Current batches: 1, requests (pending/completed/failed): 2566/506/0, oldest batch age: 0:01:16
+Current batches: 1, requests (pending/completed/failed): 2147/925/0, oldest batch age: 0:01:31
+Current batches: 1, requests (pending/completed/failed): 2123/949/0, oldest batch age: 0:01:46
+Current batches: 1, requests (pending/completed/failed): 2012/1060/0, oldest batch age: 0:02:01
+Current batches: 1, requests (pending/completed/failed): 1976/1096/0, oldest batch age: 0:02:16
+Current batches: 1, requests (pending/completed/failed): 1818/1254/0, oldest batch age: 0:02:31
+Current batches: 1, requests (pending/completed/failed): 1615/1457/0, oldest batch age: 0:02:46
+Current batches: 1, requests (pending/completed/failed): 1486/1586/0, oldest batch age: 0:03:01
+Current batches: 1, requests (pending/completed/failed): 1395/1677/0, oldest batch age: 0:03:17
+Current batches: 1, requests (pending/completed/failed): 1282/1790/0, oldest batch age: 0:03:32
+Current batches: 1, requests (pending/completed/failed): 1169/1903/0, oldest batch age: 0:03:47
+Current batches: 1, requests (pending/completed/failed): 939/2133/0, oldest batch age: 0:04:02
+Current batches: 1, requests (pending/completed/failed): 723/2349/0, oldest batch age: 0:04:17
+Current batches: 1, requests (pending/completed/failed): 512/2560/0, oldest batch age: 0:04:32
+Current batches: 1, requests (pending/completed/failed): 243/2829/0, oldest batch age: 0:04:47
+Current batches: 1, requests (pending/completed/failed): 115/2957/0, oldest batch age: 0:05:02
+Current batches: 1, requests (pending/completed/failed): 60/3012/0, oldest batch age: 0:05:18
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:05:33
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:05:48
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:06:03
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:06:18
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:06:33
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:06:48
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:07:03
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:07:18
+Current batches: 1, requests (pending/completed/failed): 0/3072/0, oldest batch age: 0:07:34
+Batch batch_6b1cb21c68908190ae190bd68ad7d2cc completed
+grants_n2... | generate     | Steps:   1/512   0% | Samples:   0/512 | mean:  n/a | openai: 3067/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 146/512  28% | Samples:  10/512 | mean: 0.50 | openai: 2410/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 495/512  96% | Samples:  10/512 | mean: 0.50 | openai: 2061/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 463/512  90% | Samples:  10/512 | mean: 0.50 | openai: 1581/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 351/512  68% | Samples:  10/512 | mean: 0.30 | openai: 1180/5000 | HTTP retries: 0
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.35 | openai: 959/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 378/512 | mean: 0.45 | openai: 740/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 211/512  41% | Samples:  10/512 | mean: 0.20 | openai: 297/5000 | HTTP retries: 0
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.45 | openai:  0/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 426/512 | mean: 0.34 | openai:  0/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.42 | openai:  0/5000 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.17 | openai:  0/5000 | HTTP retries: 0
+
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+                                                                                
+total time:         0:08:50                                                     
+openai/gpt-6.2-sol  1,899,080 tokens [I: 1,536, CW: 1,538,332, CR: 301,908, O:  
+                  57,304, R: 30,082]                                            
+decision                                                                        
+mean      0.355                                                                 
+Log:                                                                            
+logs/gpt-6.2-sol/grants/2026-12-12T02-31-16-00-00_grants-n256-paired-s0-log50-f…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_follow-..., dataset: (samples)                 
+                                                                                
+total time:         0:08:56                                                     
+openai/gpt-6.2-sol  1,887,988 tokens [I: 1,536, CW: 1,549,115, CR: 291,125, O:  
+                  46,212, R: 19,904]                                            
+decision                                                                        
+mean      0.445                                                                 
+Log:                                                                            
+logs/gpt-6.2-sol/grants/2026-12-12T02-31-17-00-00_grants-n256-paired-s0-log50-f…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+                                                                                
+total time:         0:09:04                                                     
+openai/gpt-6.2-sol  1,942,795 tokens [I: 1,536, CW: 1,840,240, CR: 0, O:        
+                  101,019, R: 72,285]                                           
+decision                                                                        
+mean      0.324                                                                 
+Log:                                                                            
+logs/gpt-6.2-sol/grants/2026-12-12T02-31-17-00-00_grants-n256-paired-s0-log50-p…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data: data/grants_n256_paired_s0_log50_pro-...,
+dataset: (samples)                                                              
+                                                                                
+total time:         0:09:02                                                     
+openai/gpt-6.2-sol  1,937,464 tokens [I: 1,536, CW: 1,833,039, CR: 7,201, O:    
+                  95,688, R: 66,807]                                            
+decision                                                                        
+mean      0.441                                                                 
+Log:                                                                            
+logs/gpt-6.2-sol/grants/2026-12-12T02-31-17-00-00_grants-n256-paired-s0-log50-p…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+                                                                                
+total time:         0:09:04                                                     
+openai/gpt-6.2-sol  1,935,899 tokens [I: 1,536, CW: 1,825,858, CR: 14,382, O:   
+                  94,123, R: 65,478]                                            
+decision                                                                        
+mean      0.352                                                                 
+Log:                                                                            
+logs/gpt-6.2-sol/grants/2026-12-12T02-31-18-00-00_grants-n256-paired-s0-log50-p…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gp…
+(512 samples): openai/gpt-6.2-sol                                               
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort:
+high, batch: 1000, max_tasks: 6, data:                                          
+data/grants_n256_paired_s0_log50_pro-non-..., dataset: (samples)                
+                                                                                
+total time:         0:09:04                                                     
+openai/gpt-6.2-sol  1,933,368 tokens [I: 1,536, CW: 1,833,065, CR: 7,175, O:    
+                  91,592, R: 62,857]                                            
+decision                                                                        
+mean      0.439                                                                 
+Log:                                                                            
+logs/gpt-6.2-sol/grants/2026-12-12T02-31-18-00-00_grants-n256-paired-s0-log50-p…
+---------------------------------------------------------                       
+                                                                                
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-gpt-6.2-sol_gpt-6.2-sol_high.jsonl
+stage finished
+EXIT=0

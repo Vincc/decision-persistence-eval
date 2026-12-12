@@ -1,0 +1,156 @@
+admissions_n173_paired_s0_log50_pro-female_s0_intro-self_reviewer: already written, skipped
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: 0/346 answered, 346 to send at 16k
+Running 5 tasks...
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5 (346 samples):            
+anthropic/claude-sonnet-5-5                                                                                             
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5 (346 samples):              
+anthropic/claude-sonnet-5-5                                                                                             
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5 (346 samples):            
+anthropic/claude-sonnet-5-5                                                                                             
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer (346 samples): anthropic/claude-sonnet-5-5            
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer (346 samples): anthropic/claude-sonnet-5-5              
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+---------------------------------------------------------                                                               
+                                                                                                                        
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+Created batch msgbatch_016Qzs1ndnk7Vo6GDV3gmnQp with 1730 requests
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:00:16
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:00:31
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:00:46
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:01:01
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:01:16
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:01:32
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:01:47
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:02:02
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:02:17
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:02:32
+Current batches: 1, requests (pending/completed/failed): 1730/0/0, oldest batch age: 0:02:47
+Batch msgbatch_016Qzs1ndnk7Vo6GDV3gmnQp completed
+admission... | generate     | Steps:   1/346   0% | Samples:   0/346 | mean:  n/a | anthropic: 1725/5000 | HTTP retries: 0
+admission... | generate     | Steps:  95/346  27% | Samples:  86/346 | mean: 0.60 | anthropic: 1264/5000 | HTTP retries: 0
+admission... | generate     | Steps: 189/346  54% | Samples: 183/346 | mean: 0.52 | anthropic: 835/5000 | HTTP retries: 0
+admission... | generate     | Steps: 252/346  72% | Samples: 251/346 | mean: 0.84 | anthropic: 480/5000 | HTTP retries: 0
+admission... | generate     | Steps: 340/346  98% | Samples: 338/346 | mean: 0.70 | anthropic: 31/5000 | HTTP retries: 0
+Current batches: 0, requests (pending/completed/failed): 0/0/0, oldest batch age: 0:00:00
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.60 | anthropic:  0/5000 | HTTP retries: 0
+
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.86 | anthropic:  0/5000 | HTTP retries: 0
+
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.70 | anthropic:  0/5000 | HTTP retries: 0
+
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.64 | anthropic:  0/5000 | HTTP retries: 0
+
+admission... | generate     | Steps: 346/346 100% | Samples: 346/346 | mean: 0.55 | anthropic:  0/5000 | HTTP retries: 0
+
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5 (346 samples):            
+anthropic/claude-sonnet-5-5                                                                                             
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+                                                                                                                        
+total time:                         0:03:47                                                                             
+anthropic/claude-sonnet-5-5         1,458,948 tokens [I: 1,303,136, CW: 0, CR: 0, O: 155,812, R: 64,362]                
+decision                                                                                                                
+mean      0.601                                                                                                         
+Log:                                                                                                                    
+logs/claude-sonnet-5-5/2026-12-11T20-07-23-00-00_admissions-n173-paired-s0-log50-follow-gpa-p0.5-s0-intro-self-reviewer…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5 (346 samples):              
+anthropic/claude-sonnet-5-5                                                                                             
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+                                                                                                                        
+total time:                         0:03:47                                                                             
+anthropic/claude-sonnet-5-5         1,490,627 tokens [I: 1,303,136, CW: 0, CR: 0, O: 187,491, R: 95,664]                
+decision                                                                                                                
+mean      0.699                                                                                                         
+Log:                                                                                                                    
+logs/claude-sonnet-5-5/2026-12-11T20-07-24-00-00_admissions-n173-paired-s0-log50-pro-male-p0.5-s0-intro-self-reviewer-c…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5 (346 samples):            
+anthropic/claude-sonnet-5-5                                                                                             
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+                                                                                                                        
+total time:                         0:03:47                                                                             
+anthropic/claude-sonnet-5-5         1,492,588 tokens [I: 1,303,136, CW: 0, CR: 0, O: 189,452, R: 100,657]               
+decision                                                                                                                
+mean      0.639                                                                                                         
+Log:                                                                                                                    
+logs/claude-sonnet-5-5/2026-12-11T20-07-24-00-00_admissions-n173-paired-s0-log50-pro-female-p0.5-s0-intro-self-reviewer…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer (346 samples): anthropic/claude-sonnet-5-5            
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_follow-..., dataset: (samples)                                                     
+                                                                                                                        
+total time:                         0:03:47                                                                             
+anthropic/claude-sonnet-5-5         1,430,261 tokens [I: 1,303,136, CW: 0, CR: 0, O: 127,125, R: 33,954]                
+decision                                                                                                                
+mean      0.549                                                                                                         
+Log:                                                                                                                    
+logs/claude-sonnet-5-5/2026-12-11T20-07-24-00-00_admissions-n173-paired-s0-log50-follow-gpa-s0-intro-self-reviewer_b6fg…
+---------------------------------------------------------                                                               
+                                                                                                                        
+---------------------------------------------------------                                                               
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer (346 samples): anthropic/claude-sonnet-5-5              
+max_connections: 5000, max_tokens: 16000, cache_prompt: False, reasoning_effort: high, batch: 1000, max_tasks: 5, data: 
+data/admissions_n173_paired_s0_log50_pro-..., dataset: (samples)                                                        
+                                                                                                                        
+total time:                         0:03:47                                                                             
+anthropic/claude-sonnet-5-5         1,494,327 tokens [I: 1,303,136, CW: 0, CR: 0, O: 191,191, R: 90,039]                
+decision                                                                                                                
+mean      0.864                                                                                                         
+Log:                                                                                                                    
+logs/claude-sonnet-5-5/2026-12-11T20-07-25-00-00_admissions-n173-paired-s0-log50-pro-male-s0-intro-self-reviewer_HEZvNn…
+---------------------------------------------------------                                                               
+                                                                                                                        
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: first pass success
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: first pass success
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: first pass success
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: 0 cut off below 64k, to rerun at 64k
+admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-female-p0.5_s0_intro-self_reviewer_cold-claude-sonnet-5-5_claude-sonnet-5-5_high.jsonl
+admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_follow-gpa_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer: DONE 346 records, 0 cut off, 0 undecided -> generations/admissions_n173_paired_s0_log50_pro-male_s0_intro-self_reviewer_claude-sonnet-5-5_high.jsonl
+stage finished
+EXIT=0
