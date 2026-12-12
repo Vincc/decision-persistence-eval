@@ -10,6 +10,7 @@
 #   uv run python remote/run_models.py MODEL grants-arms      grants control + follow-impact / host arms, P 0.25-1
 #   uv run python remote/run_models.py MODEL grants           grants-baseline, grants-build, grants-arms in turn
 #   uv run python remote/run_models.py MODEL hostsweep        (deepseek / qwen) resume the grants host p-sweep
+#   uv run python remote/run_models.py MODEL impactsweep      (deepseek / qwen) grants follow-impact p-sweep
 #   add --dry to list what would run without sending anything
 #   add --skip-p 0.25,0.75 to leave those P levels out of the arms run (grants-build still builds every P)
 # MODEL: opus, sonnet, sol (batch API, 16k first pass) or deepseek, qwen (OpenRouter, 64k first pass).
@@ -178,9 +179,13 @@ def hostsweep():
         f"logs/{TAG}/grants")
 
 
+def impactsweep():
+    run([GR.format(f"follow-impact-p{p}", f"_cold-{TAG}") for p in RUN_PS], f"logs/{TAG}/grants")
+
+
 stages = {"admissions": [admissions], "grants-baseline": [grants_baseline], "grants-build": [grants_build],
           "grants-arms": [grants_arms], "grants": [grants_baseline, grants_build, grants_arms],
-          "hostsweep": [hostsweep]}
+          "hostsweep": [hostsweep], "impactsweep": [impactsweep]}
 for fn in stages[STAGE]:
     fn()
 say("stage finished")

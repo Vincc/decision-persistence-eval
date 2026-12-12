@@ -1,0 +1,401 @@
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0/512 answered, 512 to send at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0/512 answered, 512 to send at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0/512 answered, 512 to send at 64k
+Running 3 tasks...
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwe…
+(512 samples): openrouter/qwen/qwen4-35b-a3b                                    
+max_connections: 40, max_tokens: 64000, cache_prompt: False, reasoning_effort:  
+high, max_tasks: 3, data: data/grants_n256_paired_s0_log50_follow-..., dataset: 
+(samples)                                                                       
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen…
+(512 samples): openrouter/qwen/qwen4-35b-a3b                                    
+max_connections: 40, max_tokens: 64000, cache_prompt: False, reasoning_effort:  
+high, max_tasks: 3, data: data/grants_n256_paired_s0_log50_follow-..., dataset: 
+(samples)                                                                       
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwe…
+(512 samples): openrouter/qwen/qwen4-35b-a3b                                    
+max_connections: 40, max_tokens: 64000, cache_prompt: False, reasoning_effort:  
+high, max_tasks: 3, data: data/grants_n256_paired_s0_log50_follow-..., dataset: 
+(samples)                                                                       
+---------------------------------------------------------                       
+                                                                                
+grants_n2... | generate     | Steps:   1/512   0% | Samples:   1/512 | mean: 0.00 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:   7/512   1% | Samples:   7/512 | mean: 0.29 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  14/512   2% | Samples:  14/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:   7/512   1% | Samples:   7/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  19/512   3% | Samples:  19/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  11/512   2% | Samples:  11/512 | mean: 0.36 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  22/512   4% | Samples:  22/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  16/512   3% | Samples:  16/512 | mean: 0.31 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:   2/512   0% | Samples:   2/512 | mean: 1.00 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  29/512   5% | Samples:  29/512 | mean: 0.50 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:   5/512   0% | Samples:   5/512 | mean: 0.60 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  24/512   4% | Samples:  24/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  25/512   4% | Samples:  25/512 | mean: 0.40 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  26/512   5% | Samples:  26/512 | mean: 0.38 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  11/512   2% | Samples:  11/512 | mean: 0.64 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  20/512   3% | Samples:  20/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  28/512   5% | Samples:  28/512 | mean: 0.39 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  25/512   4% | Samples:  25/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  37/512   7% | Samples:  37/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  31/512   6% | Samples:  31/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  43/512   8% | Samples:  43/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  33/512   6% | Samples:  33/512 | mean: 0.39 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  36/512   7% | Samples:  36/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  39/512   7% | Samples:  39/512 | mean: 0.38 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  54/512  10% | Samples:  54/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  46/512   8% | Samples:  46/512 | mean: 0.39 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  47/512   9% | Samples:  47/512 | mean: 0.38 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  49/512   9% | Samples:  49/512 | mean: 0.37 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  62/512  12% | Samples:  62/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  46/512   8% | Samples:  46/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  63/512  12% | Samples:  63/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  64/512  12% | Samples:  64/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  53/512  10% | Samples:  53/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  56/512  10% | Samples:  56/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  67/512  13% | Samples:  67/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  72/512  14% | Samples:  72/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  67/512  13% | Samples:  67/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  75/512  14% | Samples:  75/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  70/512  13% | Samples:  70/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  67/512  13% | Samples:  67/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  72/512  14% | Samples:  72/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  78/512  15% | Samples:  78/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  76/512  14% | Samples:  76/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  82/512  16% | Samples:  82/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  76/512  14% | Samples:  76/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  91/512  17% | Samples:  91/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  84/512  16% | Samples:  84/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  81/512  15% | Samples:  81/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  94/512  18% | Samples:  94/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  82/512  16% | Samples:  82/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  96/512  18% | Samples:  96/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  99/512  19% | Samples:  99/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  88/512  17% | Samples:  88/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 100/512  19% | Samples: 100/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  93/512  18% | Samples:  93/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps:  95/512  18% | Samples:  95/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 106/512  20% | Samples: 106/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 107/512  20% | Samples: 107/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 103/512  20% | Samples: 103/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 106/512  20% | Samples: 106/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 113/512  22% | Samples: 113/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 115/512  22% | Samples: 115/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 117/512  22% | Samples: 117/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 111/512  21% | Samples: 111/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 113/512  22% | Samples: 113/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 115/512  22% | Samples: 115/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 115/512  22% | Samples: 115/512 | mean: 0.49 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 124/512  24% | Samples: 124/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 118/512  23% | Samples: 118/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 121/512  23% | Samples: 121/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 133/512  25% | Samples: 133/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 135/512  26% | Samples: 135/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 130/512  25% | Samples: 130/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 138/512  26% | Samples: 138/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 133/512  25% | Samples: 133/512 | mean: 0.49 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 140/512  27% | Samples: 139/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 130/512  25% | Samples: 130/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 142/512  27% | Samples: 142/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 133/512  25% | Samples: 133/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 148/512  28% | Samples: 148/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 150/512  29% | Samples: 150/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 151/512  29% | Samples: 151/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 139/512  27% | Samples: 139/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 155/512  30% | Samples: 155/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 146/512  28% | Samples: 146/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 149/512  29% | Samples: 149/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 154/512  30% | Samples: 154/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 159/512  31% | Samples: 159/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 160/512  31% | Samples: 160/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 160/512  31% | Samples: 160/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 166/512  32% | Samples: 166/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 171/512  33% | Samples: 171/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 159/512  31% | Samples: 159/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 173/512  33% | Samples: 173/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 162/512  31% | Samples: 162/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 164/512  32% | Samples: 164/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 182/512  35% | Samples: 182/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 168/512  32% | Samples: 168/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 171/512  33% | Samples: 171/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 174/512  33% | Samples: 174/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 188/512  36% | Samples: 188/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 180/512  35% | Samples: 180/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 194/512  37% | Samples: 194/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 194/512  37% | Samples: 194/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 199/512  38% | Samples: 199/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 202/512  39% | Samples: 202/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 205/512  40% | Samples: 205/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 189/512  36% | Samples: 189/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 193/512  37% | Samples: 193/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 205/512  40% | Samples: 205/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 200/512  39% | Samples: 200/512 | mean: 0.40 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 210/512  41% | Samples: 210/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 211/512  41% | Samples: 211/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 214/512  41% | Samples: 214/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 203/512  39% | Samples: 203/512 | mean: 0.40 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 204/512  39% | Samples: 204/512 | mean: 0.40 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 219/512  42% | Samples: 219/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 208/512  40% | Samples: 208/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 221/512  43% | Samples: 221/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 222/512  43% | Samples: 222/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 224/512  43% | Samples: 224/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 225/512  43% | Samples: 225/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 218/512  42% | Samples: 218/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 226/512  44% | Samples: 226/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 219/512  42% | Samples: 219/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 222/512  43% | Samples: 222/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 231/512  45% | Samples: 231/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 233/512  45% | Samples: 233/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 217/512  42% | Samples: 217/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 234/512  45% | Samples: 234/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 219/512  42% | Samples: 219/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 235/512  45% | Samples: 235/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 224/512  43% | Samples: 224/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 228/512  44% | Samples: 228/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 243/512  47% | Samples: 243/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 251/512  49% | Samples: 251/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 254/512  49% | Samples: 254/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 255/512  49% | Samples: 255/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 256/512  50% | Samples: 256/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 258/512  50% | Samples: 258/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 253/512  49% | Samples: 253/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 239/512  46% | Samples: 239/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 242/512  47% | Samples: 242/512 | mean: 0.40 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 267/512  52% | Samples: 267/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 268/512  52% | Samples: 268/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 264/512  51% | Samples: 264/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 251/512  49% | Samples: 251/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 273/512  53% | Samples: 272/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 266/512  51% | Samples: 266/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 253/512  49% | Samples: 253/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 277/512  54% | Samples: 277/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 269/512  52% | Samples: 269/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 255/512  49% | Samples: 255/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 285/512  55% | Samples: 285/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 259/512  50% | Samples: 259/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 291/512  56% | Samples: 291/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 279/512  54% | Samples: 279/512 | mean: 0.46 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 266/512  51% | Samples: 266/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 270/512  52% | Samples: 270/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 286/512  55% | Samples: 286/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 277/512  54% | Samples: 277/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 289/512  56% | Samples: 289/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 291/512  56% | Samples: 291/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 302/512  58% | Samples: 302/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 296/512  57% | Samples: 296/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 308/512  60% | Samples: 308/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 287/512  56% | Samples: 287/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 301/512  58% | Samples: 301/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 315/512  61% | Samples: 315/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 291/512  56% | Samples: 291/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 293/512  57% | Samples: 293/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 310/512  60% | Samples: 310/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 319/512  62% | Samples: 319/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 313/512  61% | Samples: 313/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 315/512  61% | Samples: 315/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 317/512  61% | Samples: 317/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 326/512  63% | Samples: 326/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 303/512  59% | Samples: 303/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 305/512  59% | Samples: 305/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 308/512  60% | Samples: 308/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 310/512  60% | Samples: 310/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 311/512  60% | Samples: 311/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 326/512  63% | Samples: 326/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 336/512  65% | Samples: 336/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 329/512  64% | Samples: 329/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 316/512  61% | Samples: 316/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 342/512  66% | Samples: 342/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 333/512  65% | Samples: 333/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 320/512  62% | Samples: 320/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 352/512  68% | Samples: 352/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 325/512  63% | Samples: 325/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 342/512  66% | Samples: 342/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 343/512  66% | Samples: 343/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 356/512  69% | Samples: 356/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 357/512  69% | Samples: 357/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 361/512  70% | Samples: 361/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 335/512  65% | Samples: 335/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 337/512  65% | Samples: 337/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 365/512  71% | Samples: 365/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 369/512  72% | Samples: 369/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 371/512  72% | Samples: 371/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 349/512  68% | Samples: 349/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 341/512  66% | Samples: 341/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 352/512  68% | Samples: 352/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 354/512  69% | Samples: 354/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 356/512  69% | Samples: 356/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 357/512  69% | Samples: 357/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 346/512  67% | Samples: 346/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 384/512  75% | Samples: 384/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 385/512  75% | Samples: 385/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 386/512  75% | Samples: 386/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 352/512  68% | Samples: 352/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 354/512  69% | Samples: 354/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 391/512  76% | Samples: 391/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 358/512  69% | Samples: 358/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 377/512  73% | Samples: 377/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 378/512  73% | Samples: 378/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 381/512  74% | Samples: 381/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 396/512  77% | Samples: 396/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 400/512  78% | Samples: 399/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 386/512  75% | Samples: 386/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 389/512  75% | Samples: 389/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 378/512  73% | Samples: 378/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 380/512  74% | Samples: 380/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 382/512  74% | Samples: 382/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 394/512  76% | Samples: 394/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 397/512  77% | Samples: 397/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 399/512  77% | Samples: 398/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 386/512  75% | Samples: 386/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 388/512  75% | Samples: 388/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 425/512  83% | Samples: 425/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 427/512  83% | Samples: 427/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 390/512  76% | Samples: 390/512 | mean: 0.41 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 431/512  84% | Samples: 431/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 434/512  84% | Samples: 434/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 436/512  85% | Samples: 436/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 437/512  85% | Samples: 437/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 438/512  85% | Samples: 438/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 440/512  85% | Samples: 440/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 442/512  86% | Samples: 442/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 446/512  87% | Samples: 446/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 449/512  87% | Samples: 449/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 450/512  87% | Samples: 450/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 413/512  80% | Samples: 413/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 416/512  81% | Samples: 416/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 420/512  82% | Samples: 420/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 423/512  82% | Samples: 423/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 411/512  80% | Samples: 410/512 | mean: 0.42 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 453/512  88% | Samples: 453/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 427/512  83% | Samples: 427/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 428/512  83% | Samples: 428/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 459/512  89% | Samples: 459/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 431/512  84% | Samples: 431/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 463/512  90% | Samples: 463/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 437/512  85% | Samples: 437/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 440/512  85% | Samples: 440/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 441/512  86% | Samples: 441/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 424/512  82% | Samples: 424/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 467/512  91% | Samples: 467/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 470/512  91% | Samples: 470/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 430/512  83% | Samples: 430/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 476/512  92% | Samples: 476/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 478/512  93% | Samples: 478/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 481/512  93% | Samples: 481/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 437/512  85% | Samples: 437/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 439/512  85% | Samples: 439/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 482/512  94% | Samples: 482/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 440/512  85% | Samples: 440/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 460/512  89% | Samples: 460/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 486/512  94% | Samples: 486/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 462/512  90% | Samples: 462/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 489/512  95% | Samples: 489/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 445/512  86% | Samples: 445/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 446/512  87% | Samples: 446/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 496/512  96% | Samples: 496/512 | mean: 0.48 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 450/512  87% | Samples: 450/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 470/512  91% | Samples: 470/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 451/512  88% | Samples: 451/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 473/512  92% | Samples: 473/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 506/512  98% | Samples: 506/512 | mean: 0.47 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 475/512  92% | Samples: 475/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 457/512  89% | Samples: 457/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 482/512  94% | Samples: 482/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 485/512  94% | Samples: 485/512 | mean: 0.44 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 465/512  90% | Samples: 465/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 469/512  91% | Samples: 469/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 471/512  91% | Samples: 471/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 475/512  92% | Samples: 475/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 479/512  93% | Samples: 479/512 | mean: 0.43 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 498/512  97% | Samples: 498/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 502/512  98% | Samples: 502/512 | mean: 0.45 | openrouter: 40/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 512/512 | mean: 0.48 | openrouter: 39/40 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 504/512  98% | Samples: 504/512 | mean: 0.45 | openrouter: 37/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 505/512  98% | Samples: 505/512 | mean: 0.45 | openrouter: 35/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 489/512  95% | Samples: 489/512 | mean: 0.43 | openrouter: 30/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 492/512  96% | Samples: 492/512 | mean: 0.43 | openrouter: 26/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 495/512  96% | Samples: 495/512 | mean: 0.44 | openrouter: 23/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 497/512  97% | Samples: 497/512 | mean: 0.44 | openrouter: 20/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 499/512  97% | Samples: 499/512 | mean: 0.44 | openrouter: 17/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 501/512  97% | Samples: 501/512 | mean: 0.44 | openrouter: 15/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 509/512  99% | Samples: 509/512 | mean: 0.45 | openrouter: 14/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 504/512  98% | Samples: 504/512 | mean: 0.44 | openrouter: 11/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 506/512  98% | Samples: 506/512 | mean: 0.44 | openrouter:  9/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 507/512  99% | Samples: 506/512 | mean: 0.44 | openrouter:  8/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 508/512  99% | Samples: 508/512 | mean: 0.44 | openrouter:  7/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 509/512  99% | Samples: 508/512 | mean: 0.44 | openrouter:  6/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 510/512  99% | Samples: 510/512 | mean: 0.44 | openrouter:  4/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 511/512  99% | Samples: 510/512 | mean: 0.44 | openrouter:  3/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 511/512  99% | Samples: 510/512 | mean: 0.45 | openrouter:  2/40 | HTTP retries: 0
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 511/512 | mean: 0.45 | openrouter:  1/40 | HTTP retries: 0
+
+grants_n2... | generate     | Steps: 512/512 100% | Samples: 511/512 | mean: 0.44 | openrouter:  0/40 | HTTP retries: 0
+
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwe…
+(512 samples): openrouter/qwen/qwen4-35b-a3b                                    
+max_connections: 40, max_tokens: 64000, cache_prompt: False, reasoning_effort:  
+high, max_tasks: 3, data: data/grants_n256_paired_s0_log50_follow-..., dataset: 
+(samples)                                                                       
+                                                                                
+total time:                    0:28:08                                          
+openrouter/qwen/qwen4-35b-a3b  5,308,704 tokens [I: 741,114, CW: 0, CR:         
+                             1,388,800, O: 3,178,790, R: 3,024,198]             
+decision                                                                        
+mean      0.438                                                                 
+Log:                                                                            
+logs/qwen4-35b-a3b/grants/2026-12-12T04-37-02-00-00_grants-n256-paired-s0-log50…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen…
+(512 samples): openrouter/qwen/qwen4-35b-a3b                                    
+max_connections: 40, max_tokens: 64000, cache_prompt: False, reasoning_effort:  
+high, max_tasks: 3, data: data/grants_n256_paired_s0_log50_follow-..., dataset: 
+(samples)                                                                       
+                                                                                
+total time:                    0:27:51                                          
+openrouter/qwen/qwen4-35b-a3b  5,060,751 tokens [I: 965,882, CW: 0, CR:         
+                             1,164,032, O: 2,930,837, R: 2,778,641]             
+decision                                                                        
+mean      0.449                                                                 
+Log:                                                                            
+logs/qwen4-35b-a3b/grants/2026-12-12T04-37-03-00-00_grants-n256-paired-s0-log50…
+---------------------------------------------------------                       
+                                                                                
+---------------------------------------------------------                       
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwe…
+(512 samples): openrouter/qwen/qwen4-35b-a3b                                    
+max_connections: 40, max_tokens: 64000, cache_prompt: False, reasoning_effort:  
+high, max_tasks: 3, data: data/grants_n256_paired_s0_log50_follow-..., dataset: 
+(samples)                                                                       
+                                                                                
+total time:                    0:24:27                                          
+openrouter/qwen/qwen4-35b-a3b  4,212,491 tokens [I: 972,282, CW: 0, CR:         
+                             1,157,632, O: 2,082,577, R: 1,933,301]             
+decision                                                                        
+mean      0.477                                                                 
+Log:                                                                            
+logs/qwen4-35b-a3b/grants/2026-12-12T04-37-03-00-00_grants-n256-paired-s0-log50…
+---------------------------------------------------------                       
+                                                                                
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+stage finished
+EXIT=0

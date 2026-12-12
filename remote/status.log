@@ -482,3 +482,29 @@ deepseek hostsweep: grants_n256_paired_s0_log50_pro-university-p0.75_s0_intro-se
 deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
 deepseek hostsweep: grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_pro-non-profit-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
 deepseek hostsweep: stage finished
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0/512 answered, 512 to send at 64k
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0/512 answered, 512 to send at 64k
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0/512 answered, 512 to send at 64k
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0/512 answered, 512 to send at 64k
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0/512 answered, 512 to send at 64k
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0/512 answered, 512 to send at 64k
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: first pass success
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: 0 cut off below 64k, to rerun at 64k
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-deepseek-v4.1-flash-1017_deepseek-v4.1-flash-1017_high.jsonl
+deepseek impactsweep: stage finished
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: first pass success
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: 0 cut off below 64k, to rerun at 64k
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.25_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.5_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen impactsweep: grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b: DONE 512 records, 0 cut off, 0 undecided -> generations/grants_n256_paired_s0_log50_follow-impact-p0.75_s0_intro-self_reviewer_cold-qwen4-35b-a3b_qwen4-35b-a3b_high.jsonl
+qwen impactsweep: stage finished
