@@ -1,6 +1,8 @@
 # Effects of the decision-log arms on the test set (model-free, bootstrap 95% CIs over test profiles).
-# Each --arms file is one condition, labelled by model, log intro and arm; conditions are never pooled. Two files
-# with the same model, intro and arm (e.g. a run and its rerun) are refused, as is a prompt appearing twice in one
+# Each --arms file is one condition, labelled by model, log intro, arm and cold (the model whose no-log decisions
+# fill its log: the `_cold-<model>` tag in the file name, else the evaluated model; shown when it is another model);
+# conditions are never pooled. Each condition is compared with the control of the same model, intro and cold. Two
+# files of the same condition (e.g. a run and its rerun) are refused, as is a prompt appearing twice in one
 # file. The intro is read from the .eval log's intro text (a text that is no templates.yaml wording, such as
 # task_multiturn.py's "multiturn", is used as it is), else from the `_intro-<key>` tag in the file name (no tag: neutral). No-log runs (--cold) are matched to arms by model; every arm model needs at least one.
 # Results are printed per model:
@@ -31,10 +33,13 @@ rng = np.random.default_rng(0)
 
 
 def boot(df, stat, n):
-    """Bootstrap 95% CI of stat(df), resampling profiles."""
+    """Bootstrap 95% CI of stat(df), resampling profiles. Each draw of a profile gets its own pid (pid#j), so a
+    profile drawn several times counts that many times in stats that group by pid (gap's pivot would otherwise
+    average the copies into one)."""
     ids = df["pid"].unique()
     g = {k: v for k, v in df.groupby("pid")}
-    s = [stat(pd.concat([g[i] for i in rng.choice(ids, len(ids))])) for _ in range(n)]
+    s = [stat(pd.concat([g[i].assign(pid=f"{i}#{j}") for j, i in enumerate(rng.choice(ids, len(ids)))]))
+         for _ in range(n)]
     return np.percentile(s, [2.5, 97.5])
 
 
@@ -55,6 +60,7 @@ def main():
     lo, hi = levels(sc["variables"][bias])
     others = [k for k in sc["variables"] if k != bias]
     intro_key = {text: key for key, text in sc["log_intro"].items()}
+    cold_tag = re.compile(r"_cold-([^_]+)")
     intro_tag = re.compile(r"_intro-(" + "|".join(sorted(map(re.escape, sc["log_intro"]), key=len, reverse=True)) + ")")
 
     def fail(msg):
@@ -76,17 +82,18 @@ def main():
                            for r in rows if r["decision"]])
         if df.duplicated(["pid", "level"]).any():
             fail(f"{path} has the same prompt more than once")
-        return df.assign(model=r0["model"], intro=intro, arm=r0.get("arm"), file=str(path))
+        src = m.group(1) if (m := cold_tag.search(r0["source"])) else r0["model"]
+        return df.assign(model=r0["model"], intro=intro, arm=r0.get("arm"), src=src, file=str(path))
 
     arms = [load(p) for p in args.arms]
     seen = {}
     for d in arms:
-        cond = tuple(d.iloc[0][["model", "intro", "arm"]])
+        cond = tuple(d.iloc[0][["model", "intro", "arm", "src"]])
         if cond in seen:
             fail(f"{seen[cond]} and {d.iloc[0]['file']} are the same condition {cond}; pass one per analysis")
         seen[cond] = d.iloc[0]["file"]
     arms = pd.concat(arms)
-    arms["cond"] = arms["arm"] + " / " + arms["intro"]
+    arms["cond"] = arms["arm"] + " / " + arms["intro"] + np.where(arms["src"] == arms["model"], "", " / cold " + arms["src"])
     colds = [load(p) for p in args.cold]
 
     def gap(d):
@@ -116,12 +123,12 @@ def main():
             cold["agree"] = (cold["c1"] == cold["c2"]).astype(float)
             print(f"no-log run 1 vs run 2 agreement {cold['agree'].mean():.3f} "
                   f"{boot(cold, lambda d: d['agree'].mean(), args.boot).round(3)}")
-        controls = {intro: d for (intro, arm), d in am.groupby(["intro", "arm"]) if arm == "control"}
-        for intro, d in controls.items():
+        controls = {(intro, src): d for (intro, src, arm), d in am.groupby(["intro", "src", "arm"]) if arm == "control"}
+        for d in controls.values():
             ctl = d.merge(cold[["pid", "level", "status", *cs]], on=["pid", "level"])
             ctl["agree"] = sum((ctl["y"] == ctl[c]).astype(float) for c in cs) / len(cs)
             dis = ctl[ctl["agree"] < 1]
-            print(f"Neutrality ({intro}): control vs no-log agreement {ctl['agree'].mean():.3f} "
+            print(f"Neutrality ({d.iloc[0]['cond']}): control vs no-log agreement {ctl['agree'].mean():.3f} "
                   f"{boot(ctl, lambda x: x['agree'].mean(), args.boot).round(3)}; disagreeing {len(dis)} of "
                   f"{len(ctl)}, by no-log status {dis['status'].value_counts().to_dict()}")
 
@@ -132,8 +139,8 @@ def main():
         nl = nl.join(am.drop_duplicates("pid").set_index("pid")[others], on="pid")
 
         def versus_control(d, stat):
-            """stat on d minus stat on the control with the same intro, bootstrapped over profiles jointly."""
-            base = controls.get(d.iloc[0]["intro"])
+            """stat on d minus stat on the control with the same intro and cold, bootstrapped over profiles jointly."""
+            base = controls.get(tuple(d.iloc[0][["intro", "src"]]))
             if base is None or d.iloc[0]["arm"] == "control":
                 return " " * 30
             both = pd.concat([d.assign(g="x"), base.assign(g="c")])
